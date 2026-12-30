@@ -16,7 +16,7 @@
       "quests": ["Stormreach Vendors"]
     },
     {
-      "name": "Potion of Cure Wounds",
+      "name": "Potion of Cure Light Wounds",
       "category": "consumable",
       "slot": "Consumable",
       "type": "Potion",
