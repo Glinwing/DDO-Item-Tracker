@@ -16,6 +16,17 @@
       "quests": ["Stormreach Vendors"]
     },
     {
+      "name": "Potion of Cure Wounds",
+      "category": "consumable",
+      "slot": "Consumable",
+      "type": "Potion",
+      "ml": 1,
+      "stackSize": 100,
+      "binding": "Unbound",
+      "description": "Heals 1d6 + 2 hit points.",
+      "quests": ["Stormreach Vendors"]
+    },
+    {
       "name": "Potion of Remove Curse",
       "category": "consumable",
       "slot": "Consumable",
