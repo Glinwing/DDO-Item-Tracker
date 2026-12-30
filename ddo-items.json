@@ -1,0 +1,80 @@
+{
+  "format": "ddo-shared-feed",
+  "version": 1,
+  "updatedAt": "2026-12-29T00:00:00Z",
+  "description": "Shared DDO Item Vault feed. Upload this file to a GitHub repo and paste its raw URL in Sync -> Shared Item Feed.",
+  "items": [
+    {
+      "name": "Potion of Cure Critical Wounds",
+      "category": "consumable",
+      "slot": "Consumable",
+      "type": "Potion",
+      "ml": 1,
+      "stackSize": 100,
+      "binding": "Unbound",
+      "description": "Heals 4d6 + 7 hit points.",
+      "quests": ["Stormreach Vendors"]
+    },
+    {
+      "name": "Potion of Remove Curse",
+      "category": "consumable",
+      "slot": "Consumable",
+      "type": "Potion",
+      "ml": 1,
+      "stackSize": 100,
+      "binding": "Unbound",
+      "description": "Removes curses from the drinker.",
+      "quests": ["Stormreach Vendors"]
+    },
+    {
+      "name": "Scroll of Heal",
+      "category": "consumable",
+      "slot": "Consumable",
+      "type": "Scroll",
+      "ml": 11,
+      "stackSize": 100,
+      "binding": "Unbound",
+      "description": "Restores hit points and clears many negative conditions (UMD 40 or Divine caster).",
+      "quests": ["House Jorasco Scroll Vendor"]
+    },
+    {
+      "name": "Large Devil Scale",
+      "category": "ingredient",
+      "slot": "Ingredient",
+      "type": "Shroud Ingredient",
+      "stackSize": 10000,
+      "binding": "Unbound",
+      "description": "Rare crafting ingredient used in Green Steel altars.",
+      "quests": ["The Shroud", "Devil Assault"]
+    },
+    {
+      "name": "Lightning-Split Soarwood",
+      "category": "collectible",
+      "slot": "Collectible",
+      "type": "Cultural Collectible (Tier 5)",
+      "stackSize": 1000,
+      "binding": "Unbound",
+      "description": "Tier 5 collectible used in high-level Cannith Crafting.",
+      "quests": ["High-level Quests"]
+    },
+    {
+      "name": "+8 Supreme Ability Tome",
+      "category": "tome",
+      "slot": "Tome",
+      "type": "Ability Tome",
+      "ml": 19,
+      "binding": "Bound to Character on Acquire",
+      "description": "Grants an inherent +8 bonus to all six ability scores (applied progressively by level).",
+      "affixes": [
+        { "name": "Strength", "type": "Inherent", "value": "8" },
+        { "name": "Dexterity", "type": "Inherent", "value": "8" },
+        { "name": "Constitution", "type": "Inherent", "value": "8" },
+        { "name": "Intelligence", "type": "Inherent", "value": "8" },
+        { "name": "Wisdom", "type": "Inherent", "value": "8" },
+        { "name": "Charisma", "type": "Inherent", "value": "8" }
+      ],
+      "quests": ["DDO Store", "Special Bundles"]
+    }
+  ],
+  "sets": {}
+}
